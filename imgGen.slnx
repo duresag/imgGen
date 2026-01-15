@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="imgGen/imgGen.vcxproj" Id="d2b62fab-a22a-42f6-b43d-f7aed0a46e81" />
+</Solution>
